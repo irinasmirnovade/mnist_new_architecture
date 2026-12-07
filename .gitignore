@@ -1,0 +1,16 @@
+# ignore everything
+*
+
+# except these files and the scr folder
+!.gitignore
+!README.md
+!Report_03122026-07122026.pdf
+!six_results.json
+!six_curves.png
+!six_confusion.png
+!six_confusion.pdf
+!scr/
+!scr/mnist_loader.py
+!scr/mnist_logic.py
+!scr/mnist_start_plot.py
+!scr/mnist_gradcheck.py
